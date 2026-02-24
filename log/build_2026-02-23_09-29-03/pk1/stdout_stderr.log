@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/pk1/pk1.egg-info
+writing ../../build/pk1/pk1.egg-info/PKG-INFO
+writing dependency_links to ../../build/pk1/pk1.egg-info/dependency_links.txt
+writing entry points to ../../build/pk1/pk1.egg-info/entry_points.txt
+writing requirements to ../../build/pk1/pk1.egg-info/requires.txt
+writing top-level names to ../../build/pk1/pk1.egg-info/top_level.txt
+writing manifest file '../../build/pk1/pk1.egg-info/SOURCES.txt'
+reading manifest file '../../build/pk1/pk1.egg-info/SOURCES.txt'
+writing manifest file '../../build/pk1/pk1.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/nitro/ejercicio_distancia_ws/build/pk1/build
+creating /home/nitro/ejercicio_distancia_ws/build/pk1/build/lib
+creating /home/nitro/ejercicio_distancia_ws/build/pk1/build/lib/pk1
+copying pk1/__init__.py -> /home/nitro/ejercicio_distancia_ws/build/pk1/build/lib/pk1
+copying pk1/emisor.py -> /home/nitro/ejercicio_distancia_ws/build/pk1/build/lib/pk1
+running install
+running install_lib
+creating /home/nitro/ejercicio_distancia_ws/install/pk1/lib/python3.12/site-packages/pk1
+copying /home/nitro/ejercicio_distancia_ws/build/pk1/build/lib/pk1/__init__.py -> /home/nitro/ejercicio_distancia_ws/install/pk1/lib/python3.12/site-packages/pk1
+copying /home/nitro/ejercicio_distancia_ws/build/pk1/build/lib/pk1/emisor.py -> /home/nitro/ejercicio_distancia_ws/install/pk1/lib/python3.12/site-packages/pk1
+byte-compiling /home/nitro/ejercicio_distancia_ws/install/pk1/lib/python3.12/site-packages/pk1/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/nitro/ejercicio_distancia_ws/install/pk1/lib/python3.12/site-packages/pk1/emisor.py to emisor.cpython-312.pyc
+running install_data
+creating /home/nitro/ejercicio_distancia_ws/install/pk1/share/ament_index
+creating /home/nitro/ejercicio_distancia_ws/install/pk1/share/ament_index/resource_index
+creating /home/nitro/ejercicio_distancia_ws/install/pk1/share/ament_index/resource_index/packages
+copying resource/pk1 -> /home/nitro/ejercicio_distancia_ws/install/pk1/share/ament_index/resource_index/packages
+copying package.xml -> /home/nitro/ejercicio_distancia_ws/install/pk1/share/pk1
+running install_egg_info
+Copying ../../build/pk1/pk1.egg-info to /home/nitro/ejercicio_distancia_ws/install/pk1/lib/python3.12/site-packages/pk1-0.0.0-py3.12.egg-info
+running install_scripts
+Installing talker script to /home/nitro/ejercicio_distancia_ws/install/pk1/lib/pk1
+writing list of installed files to '/home/nitro/ejercicio_distancia_ws/build/pk1/install.log'

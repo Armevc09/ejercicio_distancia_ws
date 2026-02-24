@@ -1,0 +1,37 @@
+[1.151s] Invoking command in '/home/nitro/ejercicio_distancia_ws/src/pk2': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/nitro/ejercicio_distancia_ws/build/pk2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nitro/ejercicio_distancia_ws/install/pk2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pk2 build --build-base /home/nitro/ejercicio_distancia_ws/build/pk2/build install --record /home/nitro/ejercicio_distancia_ws/build/pk2/install.log --single-version-externally-managed install_data
+[1.318s] running egg_info
+[1.318s] creating ../../build/pk2/pk2.egg-info
+[1.327s] writing ../../build/pk2/pk2.egg-info/PKG-INFO
+[1.327s] writing dependency_links to ../../build/pk2/pk2.egg-info/dependency_links.txt
+[1.327s] writing entry points to ../../build/pk2/pk2.egg-info/entry_points.txt
+[1.327s] writing requirements to ../../build/pk2/pk2.egg-info/requires.txt
+[1.327s] writing top-level names to ../../build/pk2/pk2.egg-info/top_level.txt
+[1.327s] writing manifest file '../../build/pk2/pk2.egg-info/SOURCES.txt'
+[1.345s] reading manifest file '../../build/pk2/pk2.egg-info/SOURCES.txt'
+[1.345s] writing manifest file '../../build/pk2/pk2.egg-info/SOURCES.txt'
+[1.345s] running build
+[1.346s] running build_py
+[1.346s] creating /home/nitro/ejercicio_distancia_ws/build/pk2/build
+[1.346s] creating /home/nitro/ejercicio_distancia_ws/build/pk2/build/lib
+[1.346s] creating /home/nitro/ejercicio_distancia_ws/build/pk2/build/lib/pk2
+[1.346s] copying pk2/receptor.py -> /home/nitro/ejercicio_distancia_ws/build/pk2/build/lib/pk2
+[1.346s] copying pk2/__init__.py -> /home/nitro/ejercicio_distancia_ws/build/pk2/build/lib/pk2
+[1.346s] running install
+[1.350s] running install_lib
+[1.358s] creating /home/nitro/ejercicio_distancia_ws/install/pk2/lib/python3.12/site-packages/pk2
+[1.359s] copying /home/nitro/ejercicio_distancia_ws/build/pk2/build/lib/pk2/receptor.py -> /home/nitro/ejercicio_distancia_ws/install/pk2/lib/python3.12/site-packages/pk2
+[1.359s] copying /home/nitro/ejercicio_distancia_ws/build/pk2/build/lib/pk2/__init__.py -> /home/nitro/ejercicio_distancia_ws/install/pk2/lib/python3.12/site-packages/pk2
+[1.359s] byte-compiling /home/nitro/ejercicio_distancia_ws/install/pk2/lib/python3.12/site-packages/pk2/receptor.py to receptor.cpython-312.pyc
+[1.359s] byte-compiling /home/nitro/ejercicio_distancia_ws/install/pk2/lib/python3.12/site-packages/pk2/__init__.py to __init__.cpython-312.pyc
+[1.359s] running install_data
+[1.359s] creating /home/nitro/ejercicio_distancia_ws/install/pk2/share/ament_index
+[1.359s] creating /home/nitro/ejercicio_distancia_ws/install/pk2/share/ament_index/resource_index
+[1.359s] creating /home/nitro/ejercicio_distancia_ws/install/pk2/share/ament_index/resource_index/packages
+[1.359s] copying resource/pk2 -> /home/nitro/ejercicio_distancia_ws/install/pk2/share/ament_index/resource_index/packages
+[1.359s] copying package.xml -> /home/nitro/ejercicio_distancia_ws/install/pk2/share/pk2
+[1.359s] running install_egg_info
+[1.369s] Copying ../../build/pk2/pk2.egg-info to /home/nitro/ejercicio_distancia_ws/install/pk2/lib/python3.12/site-packages/pk2-0.0.0-py3.12.egg-info
+[1.369s] running install_scripts
+[1.443s] Installing listener script to /home/nitro/ejercicio_distancia_ws/install/pk2/lib/pk2
+[1.443s] writing list of installed files to '/home/nitro/ejercicio_distancia_ws/build/pk2/install.log'
+[1.483s] Invoked command in '/home/nitro/ejercicio_distancia_ws/src/pk2' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/nitro/ejercicio_distancia_ws/build/pk2/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/nitro/ejercicio_distancia_ws/install/pk2/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/pk2 build --build-base /home/nitro/ejercicio_distancia_ws/build/pk2/build install --record /home/nitro/ejercicio_distancia_ws/build/pk2/install.log --single-version-externally-managed install_data

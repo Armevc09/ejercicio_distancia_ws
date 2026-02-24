@@ -1,0 +1,2 @@
+[console_scripts]
+talker = pk1.emisor:main
